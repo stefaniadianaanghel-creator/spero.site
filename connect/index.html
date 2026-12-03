@@ -95,12 +95,12 @@ footer{text-align:center;margin-top:16px;font-size:11px;font-weight:500;letter-s
     <h2>Let's connect</h2>
     <p class="lead">Leave your details and we'll be in touch.</p>
 
-    <form id="connect-form" action="https://formsubmit.co/contact@consultingspero.info" method="POST">
-      <input type="hidden" name="_subject" value="New contact from the Spero QR page">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://consultingspero.info/connect/?sent=1#connect">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <form id="connect-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="fb7370a6-add3-4a65-b3fe-1b8f4bae3273">
+      <input type="hidden" name="subject" value="New contact from the Spero connect page">
+      <input type="hidden" name="from_name" value="Spero Connect">
+      <input type="hidden" name="redirect" value="https://consultingspero.info/connect/?sent=1#connect">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
       <label class="f" for="name"><span class="sr">Full name</span>
         <input id="name" type="text" name="Name" autocomplete="name" required placeholder="Full name">
@@ -124,7 +124,7 @@ footer{text-align:center;margin-top:16px;font-size:11px;font-weight:500;letter-s
 
       <label class="check" for="consent">
         <input id="consent" type="checkbox" name="Consent to be contacted" value="Yes" required>
-        <span>I agree that Spero may store my details and contact me.</span>
+        <span>I agree that Spero may store my details and contact me, as described in the <a href="/privacy-policy.html" target="_blank">Privacy Policy</a>.</span>
       </label>
 
       <button class="btn" type="submit">Get in touch</button>
